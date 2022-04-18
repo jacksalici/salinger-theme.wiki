@@ -1,3 +1,46 @@
 Besides to [Hugo Global config](https://gohugo.io/content-management/front-matter/) there are some more variables that can be used in config.toml.
 
 
+```toml
+
+# Optional Footer
+copyright = 'Name'
+
+[params]
+
+# True if the header must appears also in the homepage (default: True)
+showHeaderOnHomepage = true
+
+# Google Analytics G-Tag (optional)
+googleAnalytics = "G-XX00000"
+
+# True if you want to use Twemoji (optional)
+twemoji = true
+
+# Optional text for 404 text.
+text404 = "Some text"
+
+# Font Awesome 6 id. Optional, FA4 will be used without any ID provided.
+fontawesomekitcode = "123456789"
+```
+
+Social links can be add in the homepage by writing them directly on config.toml
+
+```
+[[params.social]]
+name = "email"
+icon = "fa fa-envelope" # name of FA icon
+url = "https://t.me/example" 
+before = "and on " # text before the icon
+after = "." # text after the icon
+```
+
+The header menu is also configurable:
+
+```
+[Menu]
+[[Menu.Main]]
+name = "Projects."
+url = "/projects/"
+weight = 1
+``` 
