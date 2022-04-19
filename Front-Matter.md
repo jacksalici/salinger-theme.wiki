@@ -1,5 +1,7 @@
+# Global Config
 Besides to [Hugo Global config](https://gohugo.io/content-management/front-matter/) there are some more variables that can be used in config.toml.
 
+## Site Params
 
 ```toml
 
@@ -24,6 +26,8 @@ text404 = "Some text"
 fontawesomekitcode = "123456789"
 ```
 
+## Social links
+
 Social links can be add in the homepage by writing them directly on config.toml
 
 ```toml
@@ -35,6 +39,8 @@ before = "and on " # text before the icon
 after = "." # text after the icon
 ```
 
+## Menu
+
 The header menu is also configurable:
 
 ```toml
@@ -44,3 +50,19 @@ name = "Projects."
 url = "/projects/"
 weight = 1
 ``` 
+
+# Page config
+
+```markdown
+---
+# the title that appears on the single page
+title: "example title"
+
+# optional: if provided appears on the home page instead of the title
+description: "this is and example description longer that the title."
+
+
+date: 2021-03-17T22:00:00Z
+slug: "website-page-cool"
+---
+```
