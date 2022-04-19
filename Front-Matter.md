@@ -26,7 +26,7 @@ fontawesomekitcode = "123456789"
 
 Social links can be add in the homepage by writing them directly on config.toml
 
-```
+```toml
 [[params.social]]
 name = "email"
 icon = "fa fa-envelope" # name of FA icon
@@ -37,7 +37,7 @@ after = "." # text after the icon
 
 The header menu is also configurable:
 
-```
+```toml
 [Menu]
 [[Menu.Main]]
 name = "Projects."
