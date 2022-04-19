@@ -66,3 +66,23 @@ date: 2021-03-17T22:00:00Z
 slug: "website-page-cool"
 ---
 ```
+
+
+# Taxonomy
+
+E.g.: you want use the categories and tags taxonomies.
+
+In the config file:
+
+```toml
+[taxonomies]
+	tag = "tags"
+	category = "categories"
+```
+
+In each article:
+
+```markdown
+categories: ["cat1"]
+tags: ["tag1", "..."]
+```
