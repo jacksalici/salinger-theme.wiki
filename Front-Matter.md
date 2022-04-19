@@ -64,6 +64,9 @@ description: "this is and example description longer that the title."
 
 date: 2021-03-17T22:00:00Z
 slug: "website-page-cool"
+
+# optional: to display toc on bigger screens (toc on smartphones isn't supported yet)
+toc: true
 ---
 ```
 
