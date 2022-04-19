@@ -67,8 +67,8 @@ slug: "website-page-cool"
 ---
 ```
 
+# Taxonomy  
 
-# Taxonomy
 
 E.g.: you want use the categories and tags taxonomies.
 
