@@ -5,7 +5,7 @@ Why this name? During the design of the light mode homepage, I was inspired by [
 ![Screenshot of the homepage](https://github.com/jacksalici/salinger-theme/blob/main/images/tn.jpg)
 
 ![LICENSE](https://img.shields.io/badge/license-MIT-blue.svg)
-![Version Badge](https://img.shields.io/badge/version-2.0.0-yellow)
+![GitHub tag (with filter)](https://img.shields.io/github/v/tag/jacksalici/salinger-theme?color=yellow)
 ![GitHub last commit (branch)](https://img.shields.io/github/last-commit/jacksalici/salinger-theme/main)
 
 ## TOC
