@@ -7,4 +7,4 @@
 * [Global Page Configuration](https://github.com/jacksalici/salinger-theme/wiki/Global-Site-Configuration)
 
 ### Layouts
-* [Home Page Layout](https://github.com/jacksalici/salinger-theme/wiki/Homepage)
+* [Home Page Settings](https://github.com/jacksalici/salinger-theme/wiki/Homepage-Settings)
