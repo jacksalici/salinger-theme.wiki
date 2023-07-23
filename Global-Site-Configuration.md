@@ -12,29 +12,7 @@ theme = "salinger"
 
 [params]
 
-# True if the header must appears also in the homepage (default: True)
-showHeaderOnHomepage = true
-
-# Google Analytics G-Tag (optional)
-googleAnalytics = "G-XX00000"
-
-# True if you want to use Twemoji (optional)
-twemoji = true
-
-# Optional text for 404 text.
-text404 = "Some text"
-
-# Font Awesome 6 id. Optional, FA4 will be used without any ID provided.
-fontawesomekitcode = "123456789"
-
-
-
-
-[params]
-
 author = "John Doe"
-description = "I'm a computer engineering student based in Modena, Italy. I like developing and designing random stuffs."
-keywords = [ "Portfolio", "developer", "coding", "maker"]
 
 # Google Analytics Tag (optional)
 googleAnalytics = "G-12345678"
@@ -67,6 +45,13 @@ showFooterOnHomepage = true # display the footer in the homepage
 showHeaderOnHomepage = true # display the navbar/header in the homepage
 showSocialOnHomepage = true # display the social icons in the homepage hero
 showOnlyFeaturedPost = true # if true, only post with featured = true in the front-matter are displayed in the homepage for each section.
+
+# SEO params
+[params.meta]
+title = "Salinger Theme for Hugo built with TailwindCSS and DaisyUI"
+description = "Salinger is a clean, minimalistic, mobile-first, blazing-fast, fancy and lightweight theme for the Hugo framework built with TailwindCSS and DaisyUI"
+keywords = ["simple", "minimal", "clean", "fast", "blog", "portfolio", "responsive", "twemoji", "recursion", "section", "tailwind", "daisyui"]
+
 
 [params.footer]
 # Footer copy text. I kindly ask you to leave a link to this theme, but actually the credit can also be changed using the "credit" param.
