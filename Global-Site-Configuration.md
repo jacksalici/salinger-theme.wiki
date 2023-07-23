@@ -1,6 +1,3 @@
-
-# Global Config
-
 Besides to [Hugo Global config](https://gohugo.io/content-management/front-matter/) there are some more variables that can be used in `hugo.toml`. Please note that an example of the config file is present in the _example-site_ folder.
 
 ## Site Params

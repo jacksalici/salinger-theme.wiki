@@ -1,6 +1,4 @@
 
-# Page config
-
 ```yaml
 title: "."
 
