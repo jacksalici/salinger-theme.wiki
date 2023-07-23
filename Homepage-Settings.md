@@ -1,5 +1,3 @@
-# Home Page Settings
-
 ## Structure
 
 The homepage can be divided into several parts:
