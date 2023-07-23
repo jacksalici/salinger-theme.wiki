@@ -1,39 +1,31 @@
 
 # Page config
 
-```markdown
+```yaml
+title: "."
+
+# The description appaers in the front page and below the title in the single-page hero.
+description: "..."
+
+# If lastmod is present, it overwrite the date in the meta.
+date: 2023-07-01
+lastMod: 2023-07-01
+
+slug: slug-of-the-page
+
+# other settings
+featured: True # if true, the article appears in the homepage (only if the site parameter showOnlyFeaturedPost is true)
+draft: False
+toc: False 
+math: False # if true, katex libraries are loaded
+
+# taxonomies terms (as defined in the hugo.toml file)
+categories: [""]
+tags: [""]
+langs: [""]
+tools: [""]
+
+# link and link text of a website displayed in the single-page hero.
+link: "http://www.example.com"
+linkText: "Example link"
 ---
-# the title that appears on the single page
-title: "example title"
-
-# optional: if provided appears on the home page instead of the title
-description: "this is and example description longer that the title."
-
-
-date: 2021-03-17T22:00:00Z
-slug: "website-page-cool"
-
-# optional: to display toc on bigger screens (toc on smartphones isn't supported yet)
-toc: true
----
-```
-
-# Taxonomy  
-
-
-E.g.: you want use the categories and tags taxonomies.
-
-In the config file:
-
-```toml
-[taxonomies]
-	tag = "tags"
-	category = "categories"
-```
-
-In each article:
-
-```markdown
-categories: ["cat1"]
-tags: ["tag1", "..."]
-```
