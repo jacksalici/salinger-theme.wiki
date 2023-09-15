@@ -37,6 +37,9 @@ logoLabel = "Salinger Theme"
 # display a theme selector in the navBar
 mainMenuShowThemes = true
 
+# display post covers in grayscale and darker when dark mode is activated
+filterCoverImages = true 
+
 # Homepage settings
 showFooterOnHomepage = true # display the footer in the homepage
 showHeaderOnHomepage = true # display the navbar/header in the homepage

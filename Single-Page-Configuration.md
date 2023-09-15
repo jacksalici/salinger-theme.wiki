@@ -26,4 +26,7 @@ tools: [""]
 # link and link text of a website displayed in the single-page hero.
 link: "http://www.example.com"
 linkText: "Example link"
+
+# cover of the article shown in the homepage
+cover: "https://gssc.esa.int/navipedia/images/a/a9/Example.jpg"
 ---
