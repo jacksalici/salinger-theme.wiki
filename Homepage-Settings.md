@@ -1,38 +1,68 @@
 ## Structure
 
-The homepage can be divided into several parts:
+The homepage is built automatically from your content. From top to bottom it contains:
 
 ### 1. Header
 
-Can hided in the homepage with the `showHeaderOnHomepage` site param. Can be customize from the [global site params](https://github.com/jacksalici/salinger-theme/wiki/Global-Site-Configuration).
+The header (logo and menus) is **hidden on the homepage by default**. To show it, set in `hugo.toml`:
 
-### 2. Hero 
-
-Title and description be edit in the front-matter of the `_index.md` file in content folder.
-
-```yaml
-title: "Hi there, this is Salinger theme."
-description: "A clean, minimalistic, mobile-first, blazing-fast, powerfull theme for Hugo framework made with Tailwind and DaisyUI. Please consider starring this project on Github."
+```toml
+[params]
+showHeaderOnHomepage = true
 ```
 
-### 3. Social links 
+Logo, label and menus are configured in the [global site params](https://github.com/jacksalici/salinger-theme/wiki/Global-Site-Configuration).
 
-Editable from site config. See Front Matter wiki page.
+### 2. Hero
+
+Title and description are taken from the front matter of `content/_index.md`. If the file has no title, the site `title` is used.
+
+```yaml
+---
+title: "Hi there, this is Salinger theme."
+description: "A clean, minimalistic, mobile-first, blazing-fast, powerful theme for Hugo made with Tailwind and DaisyUI."
+---
+```
+
+### 3. Social links
+
+The `featured` social links are shown in the hero when `showSocialOnHomepage = true` (default `false`). The links are configured in the [global site params](https://github.com/jacksalici/salinger-theme/wiki/Global-Site-Configuration#social-links).
 
 ### 4. List of sections
 
-The theme displays automatically all the articles grouped by sections (subfolders under content folder). __By default, only featured post are  displayed__. This behaviur post can be changed in the site parameters.
-```toml
-showOnlyFeaturedPost = true
-```
-Each post, to be featured, has to have the `featured` param as true in the front-matter.
+The theme lists, one after the other, the sections of your site (the folders directly under `content/`, e.g. `content/blog/`). Each section shows:
 
-Section title can be set in the `_index.md` file of each sections. 
+* its title, taken from the front matter of the section's `_index.md` (e.g. `content/blog/_index.md`). Without it, Hugo generates a title from the folder name;
+* a "See all (N)" badge that links to the section page, where N is the number of pages in the section;
+* the list of its pages, each with categories, date, description (or title, if there is no description) and cover image. See [Single Page Configuration](https://github.com/jacksalici/salinger-theme/wiki/Single-Page-Configuration).
+
+__By default, only the featured pages are listed__: a page is featured when its front matter contains `featured: true`. To list all the pages of every section, set:
+
+```toml
+[params]
+showOnlyFeaturedPost = false
+```
+
+The order of the sections is controlled by the `weight` in the front matter of their `_index.md` (lower weight first):
+
+```yaml
+---
+title: "Featured guides 🤖"
+weight: 10
+---
+```
 
 ### 5. Content
 
-The content in the `_index.md` file in content folder will be displayed here.
+The Markdown content of `content/_index.md` (below its front matter) is displayed after the list of sections.
 
 ### 6. Footer
 
-Can hided in the homepage with the `showFooterOnHomepage` site param. Can be customize from the [global site params](https://github.com/jacksalici/salinger-theme/wiki/Global-Site-Configuration).
+Like the header, the footer is **hidden on the homepage by default**. To show it:
+
+```toml
+[params]
+showFooterOnHomepage = true
+```
+
+Footer text and menu are configured in the [global site params](https://github.com/jacksalici/salinger-theme/wiki/Global-Site-Configuration#footer).
